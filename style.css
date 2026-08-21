@@ -80,3 +80,19 @@ body{
 .Xcolor{
     color:#DC81A4
 }
+
+#reset_btn:hover{
+background-color: #3f5287;
+ }
+
+#reset_btn:active {
+    background-color:#1b3daf ;
+}
+
+#new_btn:hover{
+background-color: #3f5287;
+ }
+
+#new_btn:active {
+    background-color:#1b3daf ;
+}
